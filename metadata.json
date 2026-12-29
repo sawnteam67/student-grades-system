@@ -1,0 +1,6 @@
+{
+  "name": "نظام حساب درجات الطلاب باستخدام Python",
+  "description": "مشروع تعليمي باللغة العربية لحساب درجات الطلاب والتحقق من صحة المدخلات وإصدار التقرير النهائي باستخدام لغة Python فقط.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
